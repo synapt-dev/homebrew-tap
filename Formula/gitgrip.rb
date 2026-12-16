@@ -2,8 +2,8 @@ class Gitgrip < Formula
   desc "Multi-repo workflow for synchronized branches, linked PRs, and atomic merges"
   homepage "https://synapt.dev/grip"
 
-  url "https://github.com/synapt-dev/grip/archive/refs/tags/v1.6.0.tar.gz"
-  sha256 "28a405cbd065d76c96ec6ebfcccccbe485c2728410efd5a2eeff3daa310ddb9d"
+  url "https://github.com/synapt-dev/grip/archive/refs/tags/v1.6.1.tar.gz"
+  sha256 "a4b92174e3466f106f354db45102924a8984bdd4abdf0b97f130fec41ac13e4c"
 
   license "MIT"
 
