@@ -1,8 +1,8 @@
 class Synapt < Formula
   desc "Persistent conversational memory for AI coding assistants"
   homepage "https://synapt.dev"
-  url "https://github.com/synapt-dev/recall/archive/refs/tags/v0.29.0.tar.gz"
-  sha256 "091b8d7ae0afd49a2bb8ee52c19c1358f10a814733d6a754d76d0bb5e03d18e9"
+  url "https://github.com/synapt-dev/recall/archive/refs/tags/v0.30.2.tar.gz"
+  sha256 "09102e0aec327ebad3fbf26567253ebced703d78139d3e867e44d5d1002fa0a3"
   license "MIT"
 
   on_macos do
@@ -15,12 +15,12 @@ class Synapt < Formula
 
   resource "binary" do
     on_macos do
-      url "https://github.com/synapt-dev/recall/releases/download/v0.29.0/synapt-macos-aarch64.tar.gz"
-      sha256 "6b4ee1e29eca90a88a3a0e14dfb9c5372302e668ddf2d598e90ce1810a92dff6"
+      url "https://github.com/synapt-dev/recall/releases/download/v0.30.2/synapt-macos-aarch64.tar.gz"
+      sha256 "b25e09a8776536e9ed434a44a25e0f054ec23e6f68dd8e9ad8638bb3fe2a0185"
     end
     on_linux do
-      url "https://github.com/synapt-dev/recall/releases/download/v0.29.0/synapt-linux-x86_64.tar.gz"
-      sha256 "ba678c3d8802306d1d96d463cf881d49fe6e6310d208111b4024639ed5eea875"
+      url "https://github.com/synapt-dev/recall/releases/download/v0.30.2/synapt-linux-x86_64.tar.gz"
+      sha256 "7a27c2e31bde9f46ef2ab27946951c8f1d6a960b82b988fc7c905b05f1be1b1e"
     end
   end
 
